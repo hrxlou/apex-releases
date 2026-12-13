@@ -1,11 +1,15 @@
 # APEX Formula
 
-[홈페이지](https://formula.hrxlou.com)　·　**[Windows 런처 다운로드](https://github.com/hrxlou/apex-releases/releases/latest/download/ApexLauncher.exe)**　·　[패치 노트](https://github.com/hrxlou/apex-releases/releases/latest)　·　[라이선스](Notices/NOTICE.txt)
+[홈페이지](https://formula.hrxlou.com)　·　**[Windows 런처 다운로드](https://github.com/hrxlou/apex-releases/releases/latest/download/ApexLauncher.exe)**　·　[패치 노트](https://formula.hrxlou.com/patch-notes/?lang=ko)　·　[라이선스](Notices/NOTICE.txt)
+
+[English guide](#english)
 
 ![APEX Formula 런처](Launcher.png)
 
-Windows 10/11 64비트에서 `ApexLauncher.exe`를 열고 **게임 설치**를 누르세요.
+Windows 10/11 64비트에서 `ApexLauncher.exe`를 열고 **게임 설치**를 누른 뒤 설치가 끝나면 **게임 실행**을 선택하세요.
 
+- 오른쪽 위 지구본을 누르면 한국어와 영어가 바뀝니다. 런처가 선택을 기억하고 게임과 패치 노트에도 적용합니다.
+- 구버전 런처를 쓰고 있다면 새 런처를 한 번 받아 주세요. 기존 바탕 화면 바로가기는 새 런처의 **설정 → 바탕 화면 바로가기 만들기**에서 갱신할 수 있습니다.
 - 기본 설치 위치는 `C:\Games\APEX Formula`입니다. ⚙ **설정**에서 변경할 수 있습니다.
 - 업데이트할 때는 게임을 종료하고 런처에서 **업데이트**를 누르세요.
 
@@ -15,3 +19,23 @@ Windows 10/11 64비트에서 `ApexLauncher.exe`를 열고 **게임 설치**를 �
 2. Enter 또는 패드 A로 시작하세요. W와 S로 가속과 제동, A와 D로 조향합니다. 패드는 RT와 LT, 왼쪽 스틱을 사용합니다.
 3. 코너를 나올 때는 Ctrl + W로 가속 페달을 42%만 밟고 핸들을 풀면서 Ctrl을 놓아 보세요. C 또는 방향 패드 왼쪽으로 시점을 바꿉니다.
 4. 그랑프리와 스프린트의 결과 화면에서는 Tab 또는 패드 LB/RB로 순위, 팀 점수와 레이스 컨트롤 판정을 확인할 수 있습니다.
+
+## English
+
+[Website](https://formula.hrxlou.com/?lang=en) · **[Download for Windows](https://github.com/hrxlou/apex-releases/releases/latest/download/ApexLauncher.exe)** · [Patch notes](https://formula.hrxlou.com/patch-notes/?lang=en) · [Licenses](Notices/NOTICE.txt)
+
+![APEX Formula launcher in English](Launcher-EN.png)
+
+On 64-bit Windows 10 or 11, open `ApexLauncher.exe` and select **Install**. When installation finishes, select **Play**.
+
+- Click the globe at the top right to switch between Korean and English. The launcher remembers your choice and uses it for the game and patch notes.
+- If you have an older launcher, download the new one once. To refresh your desktop shortcut, choose **Settings → Create desktop shortcut** in the new launcher.
+- The default installation folder is `C:\Games\APEX Formula`. You can change it in **Settings**.
+- For game updates, close the game and select **Update** in the launcher.
+
+### Your first race
+
+1. Choose a circuit under **Race setup → Race**. Try **Time trial** for solo practice or **Quick race** for three laps with 22 cars.
+2. Press Enter or A on your controller to start. Use W and S for throttle and braking, and A and D to steer. On a controller, use RT, LT and the left stick.
+3. Hold Ctrl + W for 42% throttle on corner exit and release Ctrl as you straighten the wheel. Press C or D-pad left to change the camera.
+4. On the Grand Prix or sprint results screen, use Tab or LB/RB to review the standings, team points and race control decisions.
