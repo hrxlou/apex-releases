@@ -1,0 +1,60 @@
+APEX Formula  /  Autodromo di Valle & Port Azur
+An independent fictional single-seater racing game for Windows.
+Original courses, track furniture, cars, racing numbers, team identities and sponsor artwork.
+22 cars / 11 constructors: Vanta, Lyra, Solis, Orbit, Axiom, Vela, Kesta, Brava, Ember, Nox and Azur.
+Cars share wheel components, the chassis simulation and power unit model. All engine audio is procedural.
+This project has no affiliation with, or endorsement by, Formula 1, the FIA or any racing team.
+
+Sporting and technical reference
+2026 FIA Formula One World Championship Regulations, Sections A, B, C
+https://www.fia.com/regulation/category/110
+For exact editions, game-specific simplifications and tests see the accompanying technical notes.
+Monte Carlo and Port Hercule environmental reference
+https://www.monte-carlo.mc/en/general/key-figures/
+https://f1experiences.com/blog/glossary-a-to-z-of-f1-experiences
+Steering and controls
+https://www.mercedesamgf1.com/news/how-does-an-f1-steering-wheel-work
+
+Photo and on-board references
+Ferrari SF-24, bodywork and sidepod reference
+https://www.autosport.com/f1/news/ferrari-focused-on-making-2024-f1-car-easier-to-drive/10575284/
+https://cdn.motorsport.com/images/mgl/68yrRWB0/s1000/ferrari-sf-24-side-detail.jpg
+https://cdn.motorsport.com/images/mgl/YpNMydJ0/s1000/ferrari-sf-24-diffuser.jpg
+Monza, main straight, grandstands and on-board framing
+https://www.fiaformula2.com/Latest/5twD1lKXlZh2E3zwriejt9/what-to-watch-for-the-key-storylines-to-look-out-for-in-monza-as-the-action
+https://www.formula1.com/en/latest/article/watch-ride-onboard-for-norriss-formidable-pole-lap-in-monza-qualifying.4qWIftLYRedtL9ab1Jlt5M
+
+Vehicle dynamics references
+Racecar Engineering — Tyre dynamics
+https://www.racecar-engineering.com/tech-explained/tyre-dynamics/
+Open Engineering — Race vehicle dynamics formulas
+https://openengineering.ca/race-vehicle-dynamics/reference/formulas.html
+
+Interface and broadcast design references
+F1 TV graphics
+https://mattbirkett.co.uk/wp/project/f1-tv-graphics/
+iRacing Season 2, 2026
+https://www.iracing.com/seasons/2026-s2/
+Assetto Corsa EVO menu screenshots, GameGPU
+https://de.gamegpu.com/Rennsimulatoren-/-Rennen/Assetto-Corsa-Evo-Test-GPU-CPU
+
+Poly Haven assets under CC0
+https://polyhaven.com/license
+Greg Zaal and Jarod Guest — https://polyhaven.com/a/table_mountain_2_puresky
+Greg Zaal — https://polyhaven.com/a/kloofendal_overcast_puresky
+Andreas Mischok — https://polyhaven.com/a/alps_field
+Dimitrios Savva — https://polyhaven.com/a/asphalt_track
+Dimitrios Savva — https://polyhaven.com/a/asphalt_pit_lane
+Charlotte Baglioni — https://polyhaven.com/a/grass_ground
+Dimitrios Savva and Jenelle van Heerden — https://polyhaven.com/a/gravel_floor_02
+Charlotte Baglioni and Dario Barresi — https://polyhaven.com/a/concrete_wall_004
+Dario Barresi, James Ray Cock and Jenelle van Heerden — https://polyhaven.com/a/cliff_side
+Amal Kumar — https://polyhaven.com/a/painted_plaster_wall
+Three species were rendered in Blender for the tree cards.
+Rico Cilliers — https://polyhaven.com/a/tree_small_02
+Rico Cilliers and Rob Tuytel — https://polyhaven.com/a/jacaranda_tree
+Rob Tuytel and Rico Cilliers — https://polyhaven.com/a/pine_tree_01
+
+Type
+Chakra Petch, Barlow, Barlow Condensed from Google Fonts. See included OFL documents.
+The Korean menu uses the Windows system font Malgun Gothic.

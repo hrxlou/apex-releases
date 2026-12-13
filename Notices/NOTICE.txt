@@ -1,0 +1,21 @@
+APEX Formula | Windows test build
+Independent fictional game. Not affiliated with or endorsed by Formula 1, FIA or any team.
+This distribution contains compiled game files for personal play and testing.
+Original code, game assets and branding remain with their respective rights holders.
+No open-source license is granted for the game or launcher by publication of these binaries.
+Third-party components remain governed by their respective licenses.
+
+See Credits.txt for original work, design references and CC0 assets from Poly Haven.
+See barlow-OFL.txt, barlowcondensed-OFL.txt and chakrapetch-OFL.txt for the
+copyright notices and SIL Open Font License covering the bundled fonts.
+Malgun Gothic is supplied by Windows and is not included here.
+
+Built with Unity 6000.5.3f1. Unity and the Unity logo are trademarks of Unity Technologies.
+Unity runtime, Mono, URP, Direct3D, DirectStorage, AMD and NVIDIA components
+are provided as part of the Windows player. See the accompanying package notices.
+https://unity.com/legal
+https://polyhaven.com/license
+
+APEX Formula는 독립적으로 제작한 가상 레이싱 게임입니다.
+배포 저장소에는 개인 플레이와 테스트를 위한 실행 파일을 제공합니다.
+게임과 런처의 소스 코드는 공개하지 않습니다. 글꼴과 외부 구성 요소에는 각 라이선스가 적용됩니다.
