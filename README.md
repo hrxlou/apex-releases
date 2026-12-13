@@ -12,7 +12,7 @@ Windows 10/11 64비트에서 `ApexLauncher.exe`를 열고 **게임 설치**를 �
 - **1.3.1 이하**를 쓰고 있다면 새 런처를 한 번 받아 주세요. 기존 바로가기는 새 런처의 **설정 → 바탕 화면 바로가기 만들기**에서 갱신하세요.
 - **1.3.2부터** 새 버전이 있으면 홈이나 설정에서 **런처 업데이트**를 누르세요. 실행 파일을 교체한 뒤 자동으로 다시 열립니다. 쓰기 권한이 있는 폴더에서 실행하세요.
 - 기본 설치 위치는 `C:\Games\APEX Formula`입니다. ⚙ **설정**에서 변경할 수 있습니다.
-- 런처 1.3.5의 홈에서 **업데이트 확인**을 누르면 새 버전이 있는지 확인할 수 있습니다. 게임 업데이트가 있으면 게임을 종료한 뒤 **업데이트**를 누르세요.
+- 런처 1.3.5부터 홈의 **업데이트 확인**을 눌러 새 버전을 확인할 수 있습니다. 게임 업데이트가 있으면 게임을 종료한 뒤 **업데이트**를 누르세요.
 - 기존 파일과 호환되는 패치가 있으면 변경된 부분만 받습니다. 패치를 사용할 수 없으면 필요한 묶음을 통째로 받습니다.
 - 모니터가 여러 대라면 게임의 **설정 → 화면 → 모니터**에서 원하는 화면을 고르세요. 적용 후 15초 안에 확인하면 다음 실행에도 같은 모니터를 사용합니다.
 
@@ -43,7 +43,7 @@ On 64-bit Windows 10 or 11, open `ApexLauncher.exe` and select **Install**. When
 - **1.3.1 or earlier** requires one manual download. Refresh your shortcut with **Settings → Create desktop shortcut** in the new launcher.
 - **From 1.3.2**, select **Update launcher** on the home screen or in Settings when an update is available. The launcher replaces its executable and restarts automatically. Run it from a writable folder.
 - The default installation folder is `C:\Games\APEX Formula`. You can change it in **Settings**.
-- In launcher 1.3.5, select **Check for updates** on the home screen. If a game update is available, close the game and select **Update**.
+- In launcher 1.3.5 or later, select **Check for updates** on the home screen. If a game update is available, close the game and select **Update**.
 - The launcher downloads only changed data when a compatible patch is available. Otherwise it downloads the required packages in full.
 - If you use multiple monitors, choose one in **Settings → Display → Monitor** in the game. Apply and confirm within 15 seconds to save your choice for the next launch.
 

@@ -1,14 +1,21 @@
-APEX Formula  /  Autodromo di Valle & Port Azur
+APEX Formula  /  Autodromo di Valle, Port Azur, Sierra Alta, Lac des Pins & Circuit des Ardennes
 An independent fictional single-seater racing game for Windows.
 Original courses, track furniture, cars, racing numbers, team identities and sponsor artwork.
 22 cars / 11 constructors: Vanta, Lyra, Solis, Orbit, Axiom, Vela, Kesta, Brava, Ember, Nox and Azur.
 Cars share wheel components, the chassis simulation and power unit model. All engine audio is procedural.
+Original music composed and produced for APEX Formula
+Grid (loading and menu), Flag (race finish) and Results (classification).
+Original circuit landscapes, moving landmarks, car controls, driver equipment and race graphics.
 This project has no affiliation with, or endorsement by, Formula 1, the FIA or any racing team.
 
 Sporting and technical reference
 2026 FIA Formula One World Championship Regulations, Sections A, B, C
 https://www.fia.com/regulation/category/110
 For exact editions, game-specific simplifications and tests see the accompanying technical notes.
+Circuit des Ardennes — a fictional interpretation of Spa-Francorchamps
+https://www.spa-francorchamps.be/fr/news/96_les-virages-du-circuit-de-spa-francorchamps
+https://www.formula1.com/en/information/belgium-circuit-de-spa-francorchamps.3LltuYaAXVRU8iezEsjzGw
+https://www.fia.com/system/files/decision-document/2026_belgian_grand_prix_-_competition_notes_-_circuit_map_pit_lane_drawing_emergency_exits_map_and_red_zone.pdf
 Monte Carlo and Port Hercule environmental reference
 https://www.monte-carlo.mc/en/general/key-figures/
 https://f1experiences.com/blog/glossary-a-to-z-of-f1-experiences
@@ -31,6 +38,8 @@ Open Engineering — Race vehicle dynamics formulas
 https://openengineering.ca/race-vehicle-dynamics/reference/formulas.html
 
 Interface and broadcast design references
+The Last of Us Part II accessibility settings, camera and motion controls
+https://www.playstation.com/en-us/games/the-last-of-us-part-ii/accessibility/
 F1 TV graphics
 https://mattbirkett.co.uk/wp/project/f1-tv-graphics/
 iRacing Season 2, 2026
@@ -54,6 +63,10 @@ Three species were rendered in Blender for the tree cards.
 Rico Cilliers — https://polyhaven.com/a/tree_small_02
 Rico Cilliers and Rob Tuytel — https://polyhaven.com/a/jacaranda_tree
 Rob Tuytel and Rico Cilliers — https://polyhaven.com/a/pine_tree_01
+
+Additional HDR panoramas, Poly Haven (CC0 1.0, https://polyhaven.com/license)
+Dimitrios Savva and Jarod Guest — https://polyhaven.com/a/golden_gate_hills
+Alex Radosnov — https://polyhaven.com/a/shudu_lake
 
 Type
 Chakra Petch, Barlow, Barlow Condensed from Google Fonts. See included OFL documents.
