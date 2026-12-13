@@ -13,6 +13,7 @@ Windows 10/11 64비트에서 `ApexLauncher.exe`를 열고 **게임 설치**를 �
 - **1.3.2부터** 새 버전이 있으면 홈이나 설정에서 **런처 업데이트**를 누르세요. 실행 파일을 교체한 뒤 자동으로 다시 열립니다. 쓰기 권한이 있는 폴더에서 실행하세요.
 - 기본 설치 위치는 `C:\Games\APEX Formula`입니다. ⚙ **설정**에서 변경할 수 있습니다.
 - 업데이트할 때는 게임을 종료하고 런처에서 **업데이트**를 누르세요.
+- 모니터가 여러 대라면 게임의 **설정 → 화면 → 모니터**에서 원하는 화면을 고르세요. 적용 후 15초 안에 확인하면 다음 실행에도 같은 모니터를 사용합니다.
 
 ## 처음 달리기
 
@@ -34,6 +35,7 @@ On 64-bit Windows 10 or 11, open `ApexLauncher.exe` and select **Install**. When
 - **From 1.3.2**, select **Update launcher** on the home screen or in Settings when an update is available. The launcher replaces its executable and restarts automatically. Run it from a writable folder.
 - The default installation folder is `C:\Games\APEX Formula`. You can change it in **Settings**.
 - For game updates, close the game and select **Update** in the launcher.
+- If you use multiple monitors, choose one in **Settings → Display → Monitor** in the game. Apply and confirm within 15 seconds to save your choice for the next launch.
 
 ### Your first race
 
