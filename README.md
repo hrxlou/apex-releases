@@ -12,8 +12,8 @@ Windows 10/11 64비트에서 `ApexLauncher.exe`를 열고 **게임 설치**를 �
 - **1.3.1 이하**를 쓰고 있다면 새 런처를 한 번 받아 주세요. 기존 바로가기는 새 런처의 **설정 → 바탕 화면 바로가기 만들기**에서 갱신하세요.
 - **1.3.2부터** 새 버전이 있으면 홈이나 설정에서 **런처 업데이트**를 누르세요. 실행 파일을 교체한 뒤 자동으로 다시 열립니다. 쓰기 권한이 있는 폴더에서 실행하세요.
 - 기본 설치 위치는 `C:\Games\APEX Formula`입니다. ⚙ **설정**에서 변경할 수 있습니다.
-- 업데이트할 때는 게임을 종료하고 런처에서 **업데이트**를 누르세요.
-- 1.3.4 런처는 기존 파일과 호환되는 패치가 있으면 변경된 부분만 받습니다. 패치를 사용할 수 없으면 필요한 묶음을 통째로 받습니다.
+- 런처 1.3.5의 홈에서 **업데이트 확인**을 누르면 새 버전이 있는지 확인할 수 있습니다. 게임 업데이트가 있으면 게임을 종료한 뒤 **업데이트**를 누르세요.
+- 기존 파일과 호환되는 패치가 있으면 변경된 부분만 받습니다. 패치를 사용할 수 없으면 필요한 묶음을 통째로 받습니다.
 - 모니터가 여러 대라면 게임의 **설정 → 화면 → 모니터**에서 원하는 화면을 고르세요. 적용 후 15초 안에 확인하면 다음 실행에도 같은 모니터를 사용합니다.
 
 ## 처음 달리기
@@ -22,8 +22,14 @@ Windows 10/11 64비트에서 `ApexLauncher.exe`를 열고 **게임 설치**를 �
 2. Enter 또는 패드 A로 시작하세요. W와 S로 가속과 제동, A와 D로 조향합니다. 패드는 RT와 LT, 왼쪽 스틱을 사용합니다.
 3. 코너를 나올 때는 Ctrl + W로 가속 페달을 42%만 밟고 핸들을 풀면서 Ctrl을 놓아 보세요. C 또는 방향 패드 왼쪽으로 시점을 바꿉니다.
 4. 그랑프리와 스프린트의 결과 화면에서는 Tab 또는 패드 LB/RB로 순위, 팀 점수와 레이스 컨트롤 판정을 확인할 수 있습니다.
-5. V 또는 패드 Y로 ERS를 전환합니다. P 또는 방향 패드 위로 피트인을 예약하거나 오른쪽 피트 진입로로 직접 들어가세요.
-6. 마지막 주행 시점은 다음 실행에도 유지됩니다. 복귀가 허용되는 세션에서는 정차 후 **일시정지 → 트랙 복귀**를 선택하면 내 차만 복귀합니다.
+5. 마지막 주행 시점은 다음 실행에도 유지됩니다. 복귀가 허용되는 세션에서는 정차 후 **일시정지 → 트랙 복귀**를 선택하면 내 차만 복귀합니다.
+
+### 아르덴에서 연습하기
+
+다섯 번째 서킷 **아르덴(CIRCUIT DES ARDENNES)**은 한 바퀴 7.004km에 코너가 19개입니다. **주행 보조 → 주행 보조 프리셋**에서 강함, 약함, 없음 중 하나를 고르세요. 강함은 조향과 제동을 함께 돕고, 약함에서는 직접 브레이크를 밟습니다. 주행 중 **L**로 레이싱 라인을 전체, 코너만, 끄기로 바꿀 수 있습니다.
+
+- **ERS**　V 또는 패드 Y로 모드를 바꿉니다. 끄기에서도 감속할 때 충전합니다. 가속 중 Shift 또는 패드 X를 누르는 동안 부스트를 씁니다. 자동 변속이면 키보드 X도 사용할 수 있습니다.
+- **피트인**　P 또는 방향 패드 위로 예약하세요. **피트 진입 제동**을 자동으로 두면 예약 없이 오른쪽 피트 진입로로 직접 들어가도 제한선 전에 차가 감속합니다.
 
 ## English
 
@@ -37,8 +43,8 @@ On 64-bit Windows 10 or 11, open `ApexLauncher.exe` and select **Install**. When
 - **1.3.1 or earlier** requires one manual download. Refresh your shortcut with **Settings → Create desktop shortcut** in the new launcher.
 - **From 1.3.2**, select **Update launcher** on the home screen or in Settings when an update is available. The launcher replaces its executable and restarts automatically. Run it from a writable folder.
 - The default installation folder is `C:\Games\APEX Formula`. You can change it in **Settings**.
-- For game updates, close the game and select **Update** in the launcher.
-- Launcher 1.3.4 downloads only changed data when a compatible patch is available. Otherwise it downloads the required packages in full.
+- In launcher 1.3.5, select **Check for updates** on the home screen. If a game update is available, close the game and select **Update**.
+- The launcher downloads only changed data when a compatible patch is available. Otherwise it downloads the required packages in full.
 - If you use multiple monitors, choose one in **Settings → Display → Monitor** in the game. Apply and confirm within 15 seconds to save your choice for the next launch.
 
 ### Your first race
@@ -47,5 +53,11 @@ On 64-bit Windows 10 or 11, open `ApexLauncher.exe` and select **Install**. When
 2. Press Enter or A on your controller to start. Use W and S for throttle and braking, and A and D to steer. On a controller, use RT, LT and the left stick.
 3. Hold Ctrl + W for 42% throttle on corner exit and release Ctrl as you straighten the wheel. Press C or D-pad left to change the camera.
 4. On the Grand Prix or sprint results screen, use Tab or LB/RB to review the standings, team points and race control decisions.
-5. Use V or Y to cycle ERS. Book a stop with P or D-pad up, or drive directly into the pit entrance on the right.
-6. Your driving camera carries over between launches. Where recovery is allowed, stop and choose **Pause → Recover** to return just your car to the track.
+5. Your driving camera carries over between launches. Where recovery is allowed, stop and choose **Pause → Recover** to return just your car to the track.
+
+### Practising at Circuit des Ardennes
+
+The fifth circuit, **Circuit des Ardennes**, has 19 turns over 7.004 km. Under **Assists → Assist preset**, choose Strong, Weak or None. Strong helps you steer and brake. Weak leaves braking to you. Press **L** on track to show the full racing line, show it only in corners or hide it.
+
+- **ERS**　Press V or gamepad Y to change modes. Off still recovers energy as you slow down. Hold Shift or gamepad X while accelerating to boost. With automatic gears, you can also hold the X key.
+- **Pit stops**　Request a stop with P or D-pad up. With **Pit entry braking** set to Automatic, the car also slows before the speed limit line when you drive straight into the pit entrance on the right without a request.
