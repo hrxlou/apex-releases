@@ -28,7 +28,9 @@ Windows 10/11 64비트에서 `ApexLauncher.exe`를 열고 **게임 설치**를 �
 
 다섯 번째 서킷 **아르덴(CIRCUIT DES ARDENNES)**은 한 바퀴 7.004km에 코너가 19개입니다. **주행 보조 → 주행 보조 프리셋**에서 강함, 약함, 없음 중 하나를 고르세요. 강함은 조향과 제동을 함께 돕고, 약함에서는 직접 브레이크를 밟습니다. 주행 중 **L**로 레이싱 라인을 전체, 코너만, 끄기로 바꿀 수 있습니다.
 
-- **ERS**　V 또는 패드 Y로 모드를 바꿉니다. 끄기에서도 감속할 때 충전합니다. 가속 중 Shift 또는 패드 X를 누르는 동안 부스트를 씁니다. 자동 변속이면 키보드 X도 사용할 수 있습니다.
+- **수동 변속**　키보드는 X로 올리고 Z로 내립니다. 새 패드 기본값은 A로 올리고 X로 내립니다. 기존 사용자는 RB와 LB를 계속 쓰거나 **설정 → 키 설정 → 패드 프리셋**에서 **F1 스타일**을 선택하세요.
+- **ERS**　V 또는 패드 Y로 모드를 바꿉니다. 끄기에서도 감속할 때 충전합니다. 가속 중 Shift 또는 패드 LB로 부스트를 씁니다. 기존 APEX 배치는 패드 X를 사용합니다.
+- **키 설정**　주행 항목에서 좌우로 기기를 고르고 Space 또는 패드 A를 누른 다음 새 키를 입력하세요. 부스트를 누르고 있는 동안만 쓸지, 누를 때마다 켜고 끌지도 고를 수 있습니다. Enter 또는 패드 X로 적용하세요.
 - **피트인**　P 또는 방향 패드 위로 예약하세요. **피트 진입 제동**을 자동으로 두면 예약 없이 오른쪽 피트 진입로로 직접 들어가도 제한선 전에 차가 감속합니다.
 
 ## English
@@ -59,5 +61,7 @@ On 64-bit Windows 10 or 11, open `ApexLauncher.exe` and select **Install**. When
 
 The fifth circuit, **Circuit des Ardennes**, has 19 turns over 7.004 km. Under **Assists → Assist preset**, choose Strong, Weak or None. Strong helps you steer and brake. Weak leaves braking to you. Press **L** on track to show the full racing line, show it only in corners or hide it.
 
-- **ERS**　Press V or gamepad Y to change modes. Off still recovers energy as you slow down. Hold Shift or gamepad X while accelerating to boost. With automatic gears, you can also hold the X key.
+- **Manual gears**　Shift up with X and down with Z on the keyboard, or up with A and down with X on a new controller profile. Existing players can keep RB and LB or choose **F1 style** under **Settings → Bindings → Controller preset**.
+- **ERS**　Press V or gamepad Y to change modes. Off still recovers energy as you slow down. Use Shift or gamepad LB to boost while accelerating. APEX Classic uses gamepad X for boost.
+- **Bindings**　Choose a driving action, select a device with left or right, then press Space or gamepad A and enter a new binding. You can also choose to hold or toggle boost. Press Enter or gamepad X to apply.
 - **Pit stops**　Request a stop with P or D-pad up. With **Pit entry braking** set to Automatic, the car also slows before the speed limit line when you drive straight into the pit entrance on the right without a request.
