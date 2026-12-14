@@ -8,7 +8,7 @@
 
 Windows 10/11 64비트에서 `ApexLauncher.exe`를 열고 **게임 설치**를 누른 뒤 설치가 끝나면 **게임 실행**을 선택하세요.
 
-- 새 버전과 설치·업데이트 완료 알림은 런처 상단 중앙에 뜹니다. **업데이트 확인** 아래에서 확인 상태와 마지막 확인 시각을 볼 수 있습니다.
+- 새 버전과 설치·업데이트 완료 알림은 런처 상단 중앙에 뜹니다. **업데이트 확인**을 직접 눌렀을 때 새 버전이 없으면 최신 상태임을 알려 드립니다. 버튼 아래에서 마지막 확인 시각을 볼 수 있습니다.
 - 오른쪽 위 지구본을 누르면 한국어와 영어가 바뀝니다. 런처가 선택을 기억하고 게임과 패치 노트에도 적용합니다.
 - **1.3.1 이하**를 쓰고 있다면 새 런처를 한 번 받아 주세요. 기존 바로가기는 새 런처의 **설정 → 바탕 화면 바로가기 만들기**에서 갱신하세요.
 - **1.3.2부터** 새 버전이 있으면 홈이나 설정에서 **런처 업데이트**를 누르세요. 실행 파일을 교체한 뒤 자동으로 다시 열립니다. 쓰기 권한이 있는 폴더에서 실행하세요.
@@ -42,7 +42,7 @@ Windows 10/11 64비트에서 `ApexLauncher.exe`를 열고 **게임 설치**를 �
 
 On 64-bit Windows 10 or 11, open `ApexLauncher.exe` and select **Install**. When installation finishes, select **Play**.
 
-- The launcher shows new versions and completed updates at the top centre. Look under **Check for updates** for the current status or last check time.
+- The launcher shows new versions and completed updates at the top centre. Select **Check for updates** to confirm when you’re up to date. The last check time appears below the button.
 - Click the globe at the top right to switch between Korean and English. The launcher remembers your choice and uses it for the game and patch notes.
 - **1.3.1 or earlier** requires one manual download. Refresh your shortcut with **Settings → Create desktop shortcut** in the new launcher.
 - **From 1.3.2**, select **Update launcher** on the home screen or in Settings when an update is available. The launcher replaces its executable and restarts automatically. Run it from a writable folder.
