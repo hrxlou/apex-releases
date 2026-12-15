@@ -17,6 +17,12 @@ Windows 10/11 64비트에서 `ApexLauncher.exe`를 열고 **게임 설치**를 �
 - 기존 파일과 호환되는 패치가 있으면 변경된 부분만 받습니다. 패치를 사용할 수 없으면 필요한 묶음을 통째로 받습니다.
 - 모니터가 여러 대라면 게임의 **설정 → 화면 → 모니터**에서 원하는 화면을 고르세요. 적용 후 15초 안에 확인하면 다음 실행에도 같은 모니터를 사용합니다.
 
+## 멀티플레이
+
+메인에서 멀티플레이를 고르고 F2 또는 패드 Y로 방을 만드세요. 최대 6명이 참가하고 AI를 포함해 22대까지 출전합니다. 공개 방은 바로 입장하고 비공개 방은 네 자리 코드를 입력합니다. 대기실에서 방장은 F2 또는 Y로 방 설정을 바꾸고 각 참가자는 F4 또는 RB로 차량을 조정합니다.
+
+위켄드에서는 아웃랩과 기록 랩을 한 번씩 달려 출발 순서를 정합니다. 예선을 먼저 마치면 자동으로 관전합니다. 본선 완주 또는 리타이어 후 Enter 또는 A로 관전하고 Page Up·Page Down 또는 LB·RB로 대상을 바꿉니다.
+
 ## 처음 달리기
 
 1. **레이스 설정 → 경기**에서 서킷을 고릅니다. 혼자 코스를 익히려면 **타임 트라이얼**을, 22대가 참가하는 3랩 경기를 원하면 **퀵 레이스**를 선택하세요.
@@ -50,6 +56,12 @@ On 64-bit Windows 10 or 11, open `ApexLauncher.exe` and select **Install**. When
 - In launcher 1.3.5 or later, select **Check for updates** on the home screen. If a game update is available, close the game and select **Update**.
 - The launcher downloads only changed data when a compatible patch is available. Otherwise it downloads the required packages in full.
 - If you use multiple monitors, choose one in **Settings → Display → Monitor** in the game. Apply and confirm within 15 seconds to save your choice for the next launch.
+
+### Multiplayer
+
+Choose Multiplayer and press F2 or Y to host. Up to six players can race in a field of up to 22 cars with AI. Join public rooms directly or enter the four-digit code for a private room. In the lobby, the host can edit the room with F2 or Y. Press F4 or RB to adjust your own car.
+
+Online weekends use one out lap and one timed lap to set the grid. You automatically spectate after qualifying. After finishing or retiring in a race, use Enter or A to spectate, then Page Up and Page Down or LB and RB to switch cars.
 
 ### Your first race
 
