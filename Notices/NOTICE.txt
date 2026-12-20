@@ -19,3 +19,14 @@ https://polyhaven.com/license
 APEX Formula는 독립적으로 제작한 가상 레이싱 게임입니다.
 배포 저장소에는 개인 플레이와 테스트를 위한 실행 파일을 제공합니다.
 게임과 런처의 소스 코드는 공개하지 않습니다. 글꼴과 외부 구성 요소에는 각 라이선스가 적용됩니다.
+
+Six circuit layouts use adapted geographic centreline data from Tomislav Bacinger (MIT). See Credits.txt for the complete license and source.
+
+Steinmark and Montclar distant terrain
+produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+https://doi.org/10.5270/ESA-c5d3d65
+
+Architectural surface scans — Poly Haven, CC0 1.0
+https://polyhaven.com/license
+Rob Tuytel — https://polyhaven.com/a/medieval_blocks_03
+Amal Kumar — https://polyhaven.com/a/plastered_wall

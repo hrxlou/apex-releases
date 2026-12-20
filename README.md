@@ -17,6 +17,14 @@ Windows 10/11 64비트에서 `ApexLauncher.exe`를 열고 **게임 설치**를 �
 - 기존 파일과 호환되는 패치가 있으면 변경된 부분만 받습니다. 패치를 사용할 수 없으면 필요한 묶음을 통째로 받습니다.
 - 모니터가 여러 대라면 게임의 **설정 → 화면 → 모니터**에서 원하는 화면을 고르세요. 적용 후 15초 안에 확인하면 다음 실행에도 같은 모니터를 사용합니다.
 
+## 서킷과 장치 설정
+
+Windows 기본값은 DirectX 11입니다. 런처의 **설정 → 그래픽 API**에서 DirectX 12를 선택하면 지원 장치에서 DLSS와 FSR 2를 쓸 수 있습니다. **한 번 실행**으로 먼저 비교해 보세요. 메뉴나 주행 화면이 깜빡이면 DirectX 11로 돌아오세요. Windows에서 게임을 다시 실행하면 기존 창으로 돌아갑니다. 최소화된 창은 복원됩니다.
+
+**레이스 설정 → 서킷**에서 코스를 고르고 Enter 또는 패드 A로 경기 설정을 여세요. 방장은 방 설정의 서킷 항목에서 Space 또는 RB로 목록을 엽니다.
+
+**설정 → 조작**에서 주행 장치를 고르고 휠과 페달을 보정하세요. HDR은 Windows에서 먼저 켜고 **설정 → 화면**에서 출력 상태를 확인하세요. 비정상 종료 후 런처에서 진단 요약을 검토하고 복사할 수 있습니다. 자동 전송하지 않습니다.
+
 ## 멀티플레이
 
 메인에서 멀티플레이를 고르고 F2 또는 패드 Y로 방을 만드세요. 최대 6명이 참가하고 AI를 포함해 22대까지 출전합니다. 공개 방은 바로 입장하고 비공개 방은 네 자리 코드를 입력합니다. 대기실에서 방장은 F2 또는 Y로 방 설정을 바꾸고 각 참가자는 F4 또는 RB로 차량을 조정합니다.
@@ -25,7 +33,7 @@ Windows 10/11 64비트에서 `ApexLauncher.exe`를 열고 **게임 설치**를 �
 
 ## 처음 달리기
 
-1. **레이스 설정 → 경기**에서 서킷을 고릅니다. 혼자 코스를 익히려면 **타임 트라이얼**을, 22대가 참가하는 3랩 경기를 원하면 **퀵 레이스**를 선택하세요.
+1. **레이스 설정 → 서킷**에서 코스를 고릅니다. 혼자 코스를 익히려면 **타임 트라이얼**을, 22대가 참가하는 3랩 경기를 원하면 **퀵 레이스**를 선택하세요.
 2. Enter 또는 패드 A로 시작하세요. W와 S로 가속과 제동, A와 D로 조향합니다. 패드는 RT와 LT, 왼쪽 스틱을 사용합니다.
 3. 코너를 나올 때는 Ctrl + W로 가속 페달을 42%만 밟고 핸들을 풀면서 Ctrl을 놓아 보세요. C 또는 방향 패드 왼쪽으로 시점을 바꿉니다.
 4. 그랑프리와 스프린트의 결과 화면에서는 Tab 또는 패드 LB/RB로 순위, 팀 점수와 레이스 컨트롤 판정을 확인할 수 있습니다.
@@ -57,6 +65,14 @@ On 64-bit Windows 10 or 11, open `ApexLauncher.exe` and select **Install**. When
 - The launcher downloads only changed data when a compatible patch is available. Otherwise it downloads the required packages in full.
 - If you use multiple monitors, choose one in **Settings → Display → Monitor** in the game. Apply and confirm within 15 seconds to save your choice for the next launch.
 
+### Circuits and devices
+
+Windows defaults to DirectX 11. Select DirectX 12 in the launcher under **Settings → Graphics API** for DLSS or FSR 2 on supported hardware. Use **Run once** to try the other mode without changing your preference. Switch back to DirectX 11 if the menus or track flicker. Launching the game again brings back the existing window.
+
+Choose **Race setup → Circuit** and press Enter or A to continue. Hosts can open the list from the circuit row in room settings with Space or RB.
+
+Choose a driving device and calibrate the wheel and pedals in **Settings → Controls**. Enable HDR in Windows before checking the output in **Settings → Display**. After an unexpected exit, the launcher lets you review and copy a local report. It never sends a report automatically.
+
 ### Multiplayer
 
 Choose Multiplayer and press F2 or Y to host. Up to six players can race in a field of up to 22 cars with AI. Join public rooms directly or enter the four-digit code for a private room. In the lobby, the host can edit the room with F2 or Y. Press F4 or RB to adjust your own car.
@@ -65,7 +81,7 @@ Online weekends use one out lap and one timed lap to set the grid. You automatic
 
 ### Your first race
 
-1. Choose a circuit under **Race setup → Race**. Try **Time trial** for solo practice or **Quick race** for three laps with 22 cars.
+1. Choose a circuit under **Race setup → Circuit**. Try **Time trial** for solo practice or **Quick race** for three laps with 22 cars.
 2. Press Enter or A on your controller to start. Use W and S for throttle and braking, and A and D to steer. On a controller, use RT, LT and the left stick.
 3. Hold Ctrl + W for 42% throttle on corner exit and release Ctrl as you straighten the wheel. Press C or D-pad left to change the camera.
 4. On the Grand Prix or sprint results screen, use Tab or LB/RB to review the standings, team points and race control decisions.
