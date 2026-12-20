@@ -19,7 +19,7 @@ Windows 10/11 64비트에서 `ApexLauncher.exe`를 열고 **게임 설치**를 �
 
 ## 서킷과 장치 설정
 
-Windows 기본값은 DirectX 11입니다. 런처의 **설정 → 그래픽 API**에서 DirectX 12를 선택하면 지원 장치에서 DLSS와 FSR 2를 쓸 수 있습니다. **한 번 실행**으로 먼저 비교해 보세요. 메뉴나 주행 화면이 깜빡이면 DirectX 11로 돌아오세요. Windows에서 게임을 다시 실행하면 기존 창으로 돌아갑니다. 최소화된 창은 복원됩니다.
+Windows 기본값은 DirectX 12입니다. 지원 장치에서 DLSS와 FSR 2를 쓸 수 있습니다. 메뉴나 주행 화면이 깜빡이면 런처의 **설정 → DirectX 11로 한 번 실행**으로 비교해 보세요. **그래픽 API**에서 평소에 사용할 모드를 선택할 수 있습니다. Windows에서 게임을 다시 실행하면 기존 창으로 돌아갑니다. 최소화된 창은 복원됩니다.
 
 **레이스 설정 → 서킷**에서 코스를 고르고 Enter 또는 패드 A로 경기 설정을 여세요. 방장은 방 설정의 서킷 항목에서 Space 또는 RB로 목록을 엽니다.
 
@@ -67,7 +67,7 @@ On 64-bit Windows 10 or 11, open `ApexLauncher.exe` and select **Install**. When
 
 ### Circuits and devices
 
-Windows defaults to DirectX 11. Select DirectX 12 in the launcher under **Settings → Graphics API** for DLSS or FSR 2 on supported hardware. Use **Run once** to try the other mode without changing your preference. Switch back to DirectX 11 if the menus or track flicker. Launching the game again brings back the existing window.
+Windows defaults to DirectX 12 with DLSS and FSR 2 available on supported hardware. If the menus or track flicker, try **Settings → Run once in DirectX 11** in the launcher. Use **Graphics API** to save your preferred mode. Launching the game again brings back the existing window.
 
 Choose **Race setup → Circuit** and press Enter or A to continue. Hosts can open the list from the circuit row in room settings with Space or RB.
 
